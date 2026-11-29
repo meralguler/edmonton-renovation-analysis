@@ -141,6 +141,60 @@ The following chart compares annual renovation-related permit records in Laurel 
 
 Note: These figures represent permit records identified using renovation-related keywords, not confirmed renovation projects or business revenue.
 
+## Data Quality & Validation
+
+To evaluate the reliability of the analysis, the dataset was examined for missing values, duplicate rows, and data types using Python and Pandas.
+
+### Dataset Overview
+
+- Total records: 249,178
+- Total columns: 25
+- Renovation-related records identified: 20,396
+- Renovation-related records from 2023 to 2025: 7,455
+
+### Missing Values
+
+The following missing values were identified in the complete dataset:
+
+| Column | Missing Values |
+|---|---:|
+| JOB_CATEGORY | 0 |
+| JOB_DESCRIPTION | 42 |
+| NEIGHBOURHOOD | 49 |
+| YEAR | 0 |
+| PERMIT_NUMBER | 249,178 |
+
+The PERMIT_NUMBER column contains no available values, limiting the ability to verify unique permit identities.
+
+### Duplicate Detection
+
+No completely identical rows were detected across the 25 columns.
+
+However, this does not guarantee that every row represents a unique renovation project.
+
+### Renovation Data Validation
+
+Among the 20,396 renovation-related records, only one record has a missing neighbourhood value.
+
+For the selected 2023–2025 period, all 7,455 renovation-related records contain neighbourhood information.
+
+Annual record counts:
+
+| Year | Records |
+|---|---:|
+| 2023 | 2,364 |
+| 2024 | 2,609 |
+| 2025 | 2,482 |
+| **Total** | **7,455** |
+
+### Key Takeaway
+
+The selected 2023–2025 dataset has complete neighbourhood information, supporting neighbourhood-level comparisons.
+
+However, renovation records were identified using keywords rather than independently verified project classifications. Missing permit identifiers also limit record-level validation.
+
+These limitations should be considered when interpreting the analysis.
+
 ## Business Insights: Laurel vs. Chappelle (2023–2025)
 
 ### Key Findings
