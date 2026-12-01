@@ -141,6 +141,16 @@ The following chart compares annual renovation-related permit records in Laurel 
 
 Note: These figures represent permit records identified using renovation-related keywords, not confirmed renovation projects or business revenue.
 
+### Neighbourhood Permit Activity: Yearly Variation (2023–2025)
+
+The chart compares the average absolute year-over-year percentage change in renovation-related permit counts across the 10 neighbourhoods with the highest total permit counts during 2023–2025.
+
+![Neighbourhood Yearly Variation](figures/neighbourhood_volatility.png)
+
+Chappelle had the lowest average absolute annual change (11.7%), while Laurel had the highest (56.0%).
+
+This measure uses only two year-over-year changes and describes historical variation, not future demand or profitability.
+
 ## Data Quality & Validation
 
 To evaluate the reliability of the analysis, the dataset was examined for missing values, duplicate rows, and data types using Python and Pandas.
