@@ -151,6 +151,16 @@ Chappelle had the lowest average absolute annual change (11.7%), while Laurel ha
 
 This measure uses only two year-over-year changes and describes historical variation, not future demand or profitability.
 
+### Neighbourhood Permit Heatmap (2023–2025)
+
+The heatmap compares annual renovation-related permit counts across Edmonton's 10 neighbourhoods with the highest total counts during 2023–2025.
+
+![Edmonton Neighbourhood Heatmap](figures/neighbourhood_heatmap.png)
+
+Laurel recorded the highest single-year count (151 in 2024), while Chappelle showed smaller year-over-year fluctuations.
+
+Darker colours represent higher permit counts. The visualization describes historical permit activity, not business profitability or future demand.
+
 ## Data Quality & Validation
 
 To evaluate the reliability of the analysis, the dataset was examined for missing values, duplicate rows, and data types using Python and Pandas.
