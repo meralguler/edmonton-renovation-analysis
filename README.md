@@ -249,6 +249,25 @@ The analysis uses permit descriptions containing renovation-related keywords. Th
 
 The comparison also covers only three years. Further research is needed before making investment or business expansion decisions.
 
+### Automated Business Insights
+
+Developed a Python script to automatically identify key patterns in Edmonton's renovation-related building permit records.
+
+The analysis identified the following results for 2023–2025:
+
+- **Highest permit activity:** Laurel, with 317 records.
+- **Lowest average absolute annual change:** Chappelle (11.7%).
+- **Highest average absolute annual change:** Laurel (56.0%).
+
+The script uses Pandas to calculate these results directly from the dataset rather than relying on manually entered neighbourhood rankings.
+
+**Run the analysis:**
+
+```cmd
+.venv\Scripts\python.exe src\business_insights.py
+```
+
+These findings describe historical permit activity. The variation comparison covers the 10 neighbourhoods with the highest permit counts and does not establish future demand or business profitability.
 
 ## Author
 
