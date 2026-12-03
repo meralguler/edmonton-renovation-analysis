@@ -50,8 +50,12 @@ average_change = (
     .mean(axis=1)
 )
 
-lowest_variation = average_change.idxmin()
-highest_variation = average_change.idxmax()
+def find_variation_extremes(changes):
+    lowest = changes.idxmin()
+    highest = changes.idxmax()
+    return lowest, highest
+
+lowest_variation, highest_variation = find_variation_extremes(average_change)
 
 print("\nLowest Annual Variation:", lowest_variation)
 print("Highest Annual Variation:", highest_variation)
