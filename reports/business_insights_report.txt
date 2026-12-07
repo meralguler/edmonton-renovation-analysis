@@ -1,0 +1,28 @@
+EDMONTON RENOVATION MARKET ANALYSIS
+Automated Business Insights Report
+----------------------------------
+
+Analysis Period: 2023-2025
+
+2023 Permit Records: 2364
+2024 Permit Records: 2609
+2025 Permit Records: 2482
+
+2024 Year-over-Year Change: 10.4%
+2025 Year-over-Year Change: -4.9%
+
+Highest Permit Activity: LAUREL (317)
+Lowest Average Absolute Annual Change: CHAPPELLE
+Highest Average Absolute Annual Change: LAUREL
+
+Note: Results reflect keyword-matched renovation-related permit records, not confirmed renovation projects.
+Variation compares the top 10 neighbourhoods by permit count.
+
+BUSINESS INSIGHTS & RECOMMENDATIONS
+-----------------------------------
+2024 vs 2023: Permit records increased by 10.4%.
+2025 vs 2024: Permit records decreased by 4.9%.
+Highest activity neighbourhood: LAUREL.
+
+Recommendation: Examine permit types and neighbourhood housing counts before making business decisions.
+Limitation: Permit counts do not directly measure revenue or renovation demand.

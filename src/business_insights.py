@@ -98,3 +98,51 @@ assert calculate_yoy_change(100, 90) == -10.0
 assert calculate_yoy_change(0, 110) is None
 
 print("\nAll YoY tests passed!")
+
+from pathlib import Path
+
+report_path = Path("reports/business_insights_report.txt")
+
+report_path.parent.mkdir(parents=True, exist_ok=True)
+
+report_text = (
+    "EDMONTON RENOVATION MARKET ANALYSIS\n"
+    "Automated Business Insights Report\n"
+    "----------------------------------\n\n"
+    "Analysis Period: 2023-2025\n\n"
+    f"2023 Permit Records: {count_2023}\n"
+    f"2024 Permit Records: {count_2024}\n"
+    f"2025 Permit Records: {count_2025}\n\n"
+    f"2024 Year-over-Year Change: {growth_2024:.1f}%\n"
+    f"2025 Year-over-Year Change: {growth_2025:.1f}%\n\n"
+    f"Highest Permit Activity: {top_neighbourhood} ({top_count})\n"
+    f"Lowest Average Absolute Annual Change: {lowest_variation}\n"
+    f"Highest Average Absolute Annual Change: {highest_variation}\n\n"
+    "Note: Results reflect keyword-matched renovation-related "
+    "permit records, not confirmed renovation projects.\n"
+    "Variation compares the top 10 neighbourhoods by permit count.\n"
+)
+
+def describe_change(change):
+    if change > 0:
+        return f"increased by {change:.1f}%"
+    elif change < 0:
+        return f"decreased by {abs(change):.1f}%"
+    else:
+        return "remained unchanged"
+
+
+report_text += (
+    "\nBUSINESS INSIGHTS & RECOMMENDATIONS\n"
+    "-----------------------------------\n"
+    f"2024 vs 2023: Permit records {describe_change(growth_2024)}.\n"
+    f"2025 vs 2024: Permit records {describe_change(growth_2025)}.\n"
+    f"Highest activity neighbourhood: {top_neighbourhood}.\n\n"
+    "Recommendation: Examine permit types and neighbourhood housing "
+    "counts before making business decisions.\n"
+    "Limitation: Permit counts do not directly measure revenue "
+    "or renovation demand.\n"
+)
+report_path.write_text(report_text, encoding="utf-8")
+
+print("\nBusiness report saved successfully!")
